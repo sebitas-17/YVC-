@@ -1,0 +1,30 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; 
+    background-color: #000; 
+}
+
+canvas {
+    display: block; 
+}
+
+#controls {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    font-family: 'Indie Flower', cursive;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 10; 
+}
+
+#controls input[type="range"] {
+    cursor: pointer;
+}
